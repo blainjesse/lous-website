@@ -15,28 +15,29 @@
 
 export const SITE = {
   // --- Identity & URLs -------------------------------------------------------
-  url: "https://astro-chalet.vercel.app", // NO trailing slash
+  url: "https://lousbarber.ca", // NO trailing slash
   lang: "en",
   // BCP 47 locale used for Open Graph (e.g. "en_US", "fr_FR", "de_DE")
   ogLocale: "en_US",
-  name: "The Alpine Loaf",
-  tagline: "Artisan bakery at the foot of Mont Blanc",
+  name: "Lou's at Salam's",
+  tagline: "Look Sharp. Feel Confident.",
   description:
-    "Artisan bakery in Chamonix: naturally leavened sourdough, all-butter pastries and homemade cakes, fresh from the oven every day from 6:30am.",
+    "Professional fades, classic cuts, beard grooming, and personalized service.",
 
   // --- Business (powers the JSON-LD LocalBusiness markup) --------------------
   business: {
     // The most specific schema.org type you can find. Useful examples:
     // "Bakery", "Restaurant", "LodgingBusiness", "HairSalon", "Plumber",
     // "SportingGoodsStore", "TouristInformationCenter"... (see schema.org)
-    schemaType: "Bakery",
-    phone: "+33450000000",
-    email: "hello@alpineloaf.example.com",
+    schemaType: "HairSalon",
+    phone: "",
+    email: "jesse@lousbarber.ca",
     address: {
-      street: "12 rue du Docteur Paccard",
-      postalCode: "74400",
-      city: "Chamonix-Mont-Blanc",
-      country: "FR",
+      street: "2733 Barnet Hwy #104",
+      postalCode: "V3E 1K9",
+      city: "Coquitlam",
+      region: "British Columbia",
+      country: "CA",
     },
     // GPS coordinates (Google Maps → right-click the location → copy)
     geo: { latitude: 45.9219, longitude: 6.8696 },
@@ -45,31 +46,31 @@ export const SITE = {
     // Link to the business's Google Business Profile
     googleBusinessUrl: "https://maps.google.com/?cid=EXAMPLE",
     socialProfiles: [
-      "https://www.instagram.com/example",
-      "https://www.facebook.com/example",
+      // "https://www.instagram.com/example",
+      // "https://www.facebook.com/example",
     ],
   },
 
   // --- Opening hours (shown on the site AND injected into the JSON-LD) -------
   // days: 0 = Monday ... 6 = Sunday. closed: true = closing day.
   openingHours: [
-    { label: "Monday", days: [0], opens: "06:30", closes: "19:00" },
-    { label: "Tuesday", days: [1], opens: "06:30", closes: "19:00" },
-    { label: "Wednesday", days: [2], closed: true },
-    { label: "Thursday", days: [3], opens: "06:30", closes: "19:00" },
-    { label: "Friday", days: [4], opens: "06:30", closes: "19:00" },
-    { label: "Saturday", days: [5], opens: "06:30", closes: "19:30" },
-    { label: "Sunday", days: [6], opens: "07:00", closes: "13:00" },
+    { label: "Monday", days: [0], opens: "10:00 AM", closes: "7:00 PM" },
+    { label: "Tuesday", days: [1], opens: "10:00 AM", closes: "7:00 PM" },
+    { label: "Wednesday", days: [2], opens: "10:00 AM", closes: "7:00 PM" },
+    { label: "Thursday", days: [3], opens: "10:00 AM", closes: "7:00 PM" },
+    { label: "Friday", days: [4], opens: "10:00 AM", closes: "7:00 PM" },
+    { label: "Saturday", days: [5], opens: "10:00 AM", closes: "7:00 PM" },
+    { label: "Sunday", days: [6], closed: true },
   ] as OpeningHours[],
 
   // --- Navigation (home page anchors + pages) --------------------------------
   navigation: [
-    { label: "Our products", href: "/#services" },
-    { label: "Our story", href: "/#about" },
-    { label: "Gallery", href: "/#gallery" },
-    { label: "Reviews", href: "/#reviews" },
-    { label: "Visit us", href: "/#info" },
-    { label: "Contact", href: "/#contact" },
+    // { label: "Our products", href: "/#services" },
+    // { label: "Our story", href: "/#about" },
+    // { label: "Gallery", href: "/#gallery" },
+    // { label: "Reviews", href: "/#reviews" },
+    // { label: "Visit us", href: "/#info" },
+    // { label: "Contact", href: "/#contact" },
   ],
 
   // --- Hero section -----------------------------------------------------------
@@ -79,64 +80,60 @@ export const SITE = {
     // "split"     = text left, framed photo right, on the dark background
     //               (best with a product close-up).
     layout: "immersive" as "immersive" | "split",
-    title: "Real bread, baked in Chamonix",
+    title: "Your Neighborhood Barber",
     // Optional: a substring of the title rendered in italic accent color.
     // Leave "" to disable.
-    titleHighlight: "Chamonix",
+    titleHighlight: "Barber",
     subtitle:
-      "Natural sourdough, stone-milled flour and homemade pastries, prepared every night in our town-centre bakehouse.",
-    image: "/images/hero.webp",
-    imageAlt: "Freshly baked sourdough loaf held on a linen cloth",
-    primaryCta: { label: "See our products", href: "/#services" },
+      "Clean fades, classic cuts, beard work, and helping clients look their best. Located inside Salam's Barbershop, I provide personalized service in a relaxed environment.",
+    image: "/images/hero.jpg",
+    imageAlt: "Assorted barber utensils",
+    primaryCta: { label: "Appointments Only", href: "https://calendar.app.google/vmDksbUY86ojhCVGA" },
     secondaryCta: { label: "Find us", href: "/#info" },
     // Trust badges shown under the buttons (2 to 4 short items).
     // Great spots for the Google rating, founding year, a signature promise.
-    highlights: ["★ 4.7 on Google", "Family-run since 1987", "Fresh from 6:30am"],
+    highlights: [
+      // "★ 4.7 on Google",
+      // "Family-run since 1987",
+      // "Fresh from 6:30am"
+    ],
   },
 
   // --- Services / products (3 to 6 cards) -------------------------------------
   services: {
-    eyebrow: "What we bake", // small uppercase label above the title ("" hides it)
-    title: "Our products",
-    intro: "Everything is kneaded, shaped and baked on site, every single day.",
+    eyebrow: "Services", // small uppercase label above the title ("" hides it)
+    title: "Our prices",
+    intro: "",
     items: [
       {
-        title: "Sourdough breads",
-        description:
-          "Stone-milled boules, country loaves, seeded or plain: a slow 24-hour fermentation for bread that keeps all week.",
-        icon: "bread",
+        title: "Men's haircut",
+        price: "$30",
       },
       {
-        title: "All-butter pastries",
-        description:
-          "Croissants, pains au chocolat and flaky brioches made with AOP Charentes-Poitou butter, baked in batches until noon.",
-        icon: "croissant",
+        title: "Beard trimming",
+        price: "$20",
       },
       {
-        title: "Homemade cakes",
-        description:
-          "Seasonal fruit tarts, éclairs and our famous mont-blanc with Ardèche chestnut cream.",
-        icon: "cake",
+        title: "Haircut & beard",
+        price: "$45",
       },
       {
-        title: "Lunch on the go",
-        description:
-          "Baguette sandwiches, fougasses and quiches — perfect to slip into your pack before riding the cable car.",
-        icon: "sandwich",
+        title: "Kids & seniors",
+        price: "$25",
       },
     ],
   },
 
   // --- About -------------------------------------------------------------------
   about: {
-    eyebrow: "Since 1987",
-    title: "Our story",
+    // eyebrow: "Since 1987",
+    title: "Our mission",
     paragraphs: [
-      "Settled on rue du Docteur Paccard since 1987, The Alpine Loaf has been run by the Ravanel family for three generations. We work exclusively with stone-milled Alpine flours and a sourdough starter we have kept alive for over thirty years.",
-      "Summer and winter alike, the ovens are lit at 3am so that mountain guides, seasonal workers and families find warm bread the minute we open.",
+      "At Lou's Barber @ Salam's, every haircut is delivered with attention to detail and pride in craftsmanship.",
+      "Whether you're after a skin fade, taper fade, beard lineup, or a classic gentleman's cut, you'll leave looking your best.",
     ],
-    image: "/images/about.webp",
-    imageAlt: "Baker's hands kneading floured dough on a dark workbench",
+    image: "/images/about.jpg",
+    imageAlt: "Assorted barber shears",
   },
 
   // --- Gallery (4 to 8 images) ---------------------------------------------------
@@ -209,9 +206,9 @@ export const SITE = {
 
   // --- Call-to-action banner ------------------------------------------------------
   ctaBanner: {
-    title: "Planning an event?",
-    text: "Buffets, weddings, seminars or mountain-hut resupply: write to us and we'll send a quote within 24 hours.",
-    button: { label: "Request a quote", href: "/#contact" },
+    title: "Need a groom?",
+    text: "Professional fades, beard work, and classic barbering done right.",
+    button: { label: "Book an appointment", href: "https://calendar.app.google/vmDksbUY86ojhCVGA" },
   },
 
   // --- Contact form ------------------------------------------------------------------
@@ -219,7 +216,7 @@ export const SITE = {
     eyebrow: "Get in touch",
     title: "Write to us",
     intro:
-      "A question, a special order? Leave us a message — we reply within one business day.",
+      "A question, a haircut, or a simple message? Send us an email.",
     // Form endpoint. Options:
     //  1. Formspree/Basin: paste the URL the service gives you.
     //  2. Your own backend (any endpoint accepting a classic form POST).

@@ -17,14 +17,14 @@ const { services } = SITE;
       {
         services.items.map((item, index) => (
           <article class="card service-card reveal">
-            <span class="service-index" aria-hidden="true">
+            <!-- <span class="service-index" aria-hidden="true">
               {String(index + 1).padStart(2, "0")}
-            </span>
-            <p class="service-icon">
+            </span> -->
+            <!-- <p class="service-icon">
               <Icon name={item.icon} size={30} />
-            </p>
-            <h3>{item.title}</h3>
-            <p class="service-description">{item.description}</p>
+            </p> -->
+            <h3 class="service-title">{item.title}</h3>
+            <p class="service-price">{item.price}</p>
           </article>
         ))
       }
@@ -33,6 +33,14 @@ const { services } = SITE;
 </section>
 
 <style>
+  .service-card {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    /* gap: var(--space-2); */
+  }
+
   .intro {
     color: var(--color-text-muted);
     font-size: var(--text-lg);
@@ -69,9 +77,20 @@ const { services } = SITE;
     }
   }
 
-  .service-description {
-    font-size: var(--text-sm);
-    color: var(--color-text-muted);
-    margin: 0;
+  .service-title {
+    margin-bottom: 0;
+    margin-right: 0.5rem;
+  }
+
+  .service-price {
+    /* position: absolute; */
+    /* top: var(--space-2); */
+    /* right: var(--space-3); */
+    margin-bottom: 0;
+    font-family: var(--font-heading);
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--color-accent-bright);
+    transition: color var(--transition);
   }
 </style>
