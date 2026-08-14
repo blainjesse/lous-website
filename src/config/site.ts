@@ -129,7 +129,7 @@ export const SITE = {
     // eyebrow: "Since 1987",
     title: "Our mission",
     paragraphs: [
-      "At Lou's Barber @ Salam's, every haircut is delivered with attention to detail and pride in craftsmanship.",
+      "At Lou's Barber at Salam's, every haircut is delivered with attention to detail and pride in craftsmanship.",
       "Whether you're after a skin fade, taper fade, beard lineup, or a classic gentleman's cut, you'll leave looking your best.",
     ],
     image: "/images/about.jpg",
