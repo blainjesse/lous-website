@@ -17,12 +17,14 @@ const { services } = SITE;
       {
         services.items.map((item, index) => (
           <article class="card service-card reveal">
+            {/*
             <!-- <span class="service-index" aria-hidden="true">
               {String(index + 1).padStart(2, "0")}
             </span> -->
             <!-- <p class="service-icon">
               <Icon name={item.icon} size={30} />
             </p> -->
+            */}
             <h3 class="service-title">{item.title}</h3>
             <p class="service-price">{item.price}</p>
           </article>
@@ -38,7 +40,6 @@ const { services } = SITE;
     flex-direction: row;
     align-items: center;
     justify-content: center;
-    /* gap: var(--space-2); */
   }
 
   .intro {
@@ -83,9 +84,6 @@ const { services } = SITE;
   }
 
   .service-price {
-    /* position: absolute; */
-    /* top: var(--space-2); */
-    /* right: var(--space-3); */
     margin-bottom: 0;
     font-family: var(--font-heading);
     font-size: 1.6rem;

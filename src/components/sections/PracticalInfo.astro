@@ -38,21 +38,21 @@ const directionsUrl = `https://www.google.com/maps/dir/?api=1&destination=${enco
           {business.address.street}<br />
           {business.address.postalCode} {business.address.city}
         </p>
-        <p>
+        {/* <p>
           <a href={`tel:${business.phone}`}>{business.phone}</a>
-        </p>
+        </p> */}
         <p class="info-actions">
           <a class="button" href={directionsUrl} target="_blank" rel="noopener noreferrer">
             {ui.directionsLabel}
           </a>
-          <!-- <a
+          {/* <a
             class="button button-secondary"
             href={business.googleBusinessUrl}
             target="_blank"
             rel="noopener noreferrer"
           >
             {ui.googleProfileLabel}
-          </a> -->
+          </a> */}
         </p>
       </div>
     </div>
