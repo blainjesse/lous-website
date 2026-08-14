@@ -1,5 +1,5 @@
 {
-  "name": "astro-chalet",
+  "name": "lous-website",
   "type": "module",
   "version": "1.0.0",
   "description": "Chalet — the Astro theme for local businesses. One config file, local SEO built in (JSON-LD LocalBusiness + FAQ), GDPR-ready, zero JS framework, Lighthouse-friendly.",
@@ -18,8 +18,8 @@
     "hotel"
   ],
   "license": "MIT",
-  "author": "Antoine Grange",
-  "homepage": "https://astro-chalet.vercel.app",
+  "author": "Jesse Blain",
+  "homepage": "https://lousbarber.ca",
   "repository": {
     "type": "git",
     "url": "https://github.com/M4xKey/astro-chalet"
@@ -35,5 +35,8 @@
   "dependencies": {
     "@astrojs/sitemap": "^3.7.0",
     "astro": "^6.4.0"
+  },
+  "devDependencies": {
+    "wrangler": "^4.122.0"
   }
 }

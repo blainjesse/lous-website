@@ -1,0 +1,7 @@
+{
+  "name": "lous-website",
+  "compatibility_date": "2026-08-13", // Update to the day you deploy
+  "assets": {
+    "directory": "./dist"
+  }
+}
