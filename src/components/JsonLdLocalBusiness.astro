@@ -34,7 +34,7 @@ const data = {
   name: SITE.name,
   description: SITE.description,
   url: SITE.url,
-  telephone: SITE.business.phone,
+  // telephone: SITE.business.phone,
   email: SITE.business.email,
   image: new URL(SITE.hero.image, SITE.url).href,
   priceRange: SITE.business.priceRange,
@@ -51,7 +51,7 @@ const data = {
     longitude: SITE.business.geo.longitude,
   },
   openingHoursSpecification: hoursSchema,
-  sameAs: [...SITE.business.socialProfiles, SITE.business.googleBusinessUrl],
+  sameAs: [...SITE.business.socialProfiles],
 };
 ---
 

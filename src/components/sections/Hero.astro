@@ -12,7 +12,10 @@
 // Both end with the mountain-ridge divider into the light content, and the
 // image is a real <img fetchpriority="high"> (not a CSS background) so the
 // browser treats it as the LCP priority.
+import { Image } from "astro:assets";
 import { SITE } from "../../config/site";
+
+const images = import.meta.glob<{ default: ImageMetadata }>("/src/images/*.webp");
 
 const { hero } = SITE;
 const immersive = hero.layout === "immersive";
@@ -28,13 +31,15 @@ const [beforeHl, afterHl] = hasHighlight
 <section class:list={["hero", { immersive }]}>
   {
     immersive && (
-      <img
-        src={hero.image}
+      <Image
+        src={images[`/src${hero.image}`]()}
+        data-src={hero.image}
         alt=""
         class="hero-backdrop"
         width="1920"
         height="1280"
         fetchpriority="high"
+        loading="eager"
       />
     )
   }
@@ -72,8 +77,9 @@ const [beforeHl, afterHl] = hasHighlight
     {
       !immersive && (
         <figure class="hero-figure">
-          <img
-            src={hero.image}
+          <Image
+            src={images[`/src${hero.image}`]()}
+            data-src={hero.image}
             alt={hero.imageAlt}
             class="hero-image"
             width="560"

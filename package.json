@@ -37,6 +37,7 @@
     "astro": "^6.4.0"
   },
   "devDependencies": {
+    "sharp": "^0.35.3",
     "wrangler": "^4.122.0"
   }
 }

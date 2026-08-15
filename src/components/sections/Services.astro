@@ -12,7 +12,7 @@ const { services } = SITE;
   <div class="container">
     {services.eyebrow && <p class="section-eyebrow">{services.eyebrow}</p>}
     <h2>{services.title}</h2>
-    <p class="intro">{services.intro}</p>
+    {services.intro && <p class="intro">{services.intro}</p>}
     <div class="grid-3">
       {
         services.items.map((item, index) => (

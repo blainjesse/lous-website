@@ -30,7 +30,7 @@ export const SITE = {
     // "Bakery", "Restaurant", "LodgingBusiness", "HairSalon", "Plumber",
     // "SportingGoodsStore", "TouristInformationCenter"... (see schema.org)
     schemaType: "HairSalon",
-    phone: "",
+    // phone: "",
     email: "jesse@lousbarber.ca",
     address: {
       street: "2733 Barnet Hwy #104",
@@ -40,11 +40,11 @@ export const SITE = {
       country: "CA",
     },
     // GPS coordinates (Google Maps → right-click the location → copy)
-    geo: { latitude: 45.9219, longitude: 6.8696 },
+    geo: { latitude: 49.2784307, longitude: -122.8141716 },
     // Price range shown by Google: "€", "€€", "€€€" (or "$", "$$"...)
-    priceRange: "€",
+    priceRange: "$",
     // Link to the business's Google Business Profile
-    googleBusinessUrl: "https://maps.google.com/?cid=EXAMPLE",
+    // googleBusinessUrl: "https://maps.google.com/?cid=EXAMPLE",
     socialProfiles: [
       // "https://www.instagram.com/example",
       // "https://www.facebook.com/example",
@@ -54,12 +54,12 @@ export const SITE = {
   // --- Opening hours (shown on the site AND injected into the JSON-LD) -------
   // days: 0 = Monday ... 6 = Sunday. closed: true = closing day.
   openingHours: [
-    { label: "Monday", days: [0], opens: "10:00 AM", closes: "7:00 PM" },
-    { label: "Tuesday", days: [1], opens: "10:00 AM", closes: "7:00 PM" },
-    { label: "Wednesday", days: [2], opens: "10:00 AM", closes: "7:00 PM" },
-    { label: "Thursday", days: [3], opens: "10:00 AM", closes: "7:00 PM" },
-    { label: "Friday", days: [4], opens: "10:00 AM", closes: "7:00 PM" },
-    { label: "Saturday", days: [5], opens: "10:00 AM", closes: "7:00 PM" },
+    { label: "Monday", days: [0], closed: true },
+    { label: "Tuesday", days: [1], closed: true },
+    { label: "Wednesday", days: [2], closed: true },
+    { label: "Thursday", days: [3], opens: "10:00 AM", closes: "6:00 PM" },
+    { label: "Friday", days: [4], closed: true },
+    { label: "Saturday", days: [5], opens: "10:00 AM", closes: "6:00 PM" },
     { label: "Sunday", days: [6], closed: true },
   ] as OpeningHours[],
 
@@ -86,7 +86,7 @@ export const SITE = {
     titleHighlight: "Barber",
     subtitle:
       "Clean fades, classic cuts, beard work, and helping clients look their best. Located inside Salam's Barbershop, I provide personalized service in a relaxed environment.",
-    image: "/images/hero.jpg",
+    image: "/images/hero.webp",
     imageAlt: "Assorted barber utensils",
     primaryCta: { label: "Appointments Only", href: "https://calendar.app.google/vmDksbUY86ojhCVGA" },
     secondaryCta: { label: "Find us", href: "/#info" },
@@ -107,7 +107,7 @@ export const SITE = {
     items: [
       {
         title: "Men's haircut",
-        price: "$30",
+        price: "$32",
       },
       {
         title: "Beard trimming",
@@ -119,7 +119,7 @@ export const SITE = {
       },
       {
         title: "Kids & seniors",
-        price: "$25",
+        price: "$27",
       },
     ],
   },
@@ -132,7 +132,7 @@ export const SITE = {
       "At Lou's Barber at Salam's, every haircut is delivered with attention to detail and pride in craftsmanship.",
       "Whether you're after a skin fade, taper fade, beard lineup, or a classic gentleman's cut, you'll leave looking your best.",
     ],
-    image: "/images/about.jpg",
+    image: "/images/about.webp",
     imageAlt: "Assorted barber shears",
   },
 
@@ -252,7 +252,7 @@ export const SITE = {
     hoursTitle: "Opening hours",
     findUsTitle: "Find us",
     infoEyebrow: "Practical",
-    infoTitle: "Visit us",
+    infoTitle: "Appointment availability",
     directionsLabel: "Directions on Google Maps",
     googleProfileLabel: "Our Google profile",
     readAllReviews: "Read all reviews on Google →",

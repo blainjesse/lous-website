@@ -7,4 +7,9 @@ import { SITE } from "./src/config/site";
 export default defineConfig({
   site: SITE.url,
   integrations: [sitemap()],
+  vite: {
+    build: {
+      assetsInlineLimit: 10240,
+    },
+  },
 });

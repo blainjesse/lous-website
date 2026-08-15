@@ -28,22 +28,21 @@ function socialLabel(url: string): string {
         {SITE.business.address.postalCode} {SITE.business.address.city}
       </p>
       <p class="footer-text">
-        <a href={`tel:${SITE.business.phone}`}>{SITE.business.phone}</a><br />
+        {/*<a href={`tel:${SITE.business.phone}`}>{SITE.business.phone}</a><br />*/}
         <a href={`mailto:${SITE.business.email}`}>{SITE.business.email}</a>
       </p>
     </div>
 
-    <nav class="footer-nav" aria-label="Legal links">
-      {/*<!-- <a href="/legal-notice/">{SITE.ui.legalNoticeLabel}</a> -->
-      <!-- <a href="/privacy-policy/">{SITE.ui.privacyPolicyLabel}</a> -->*/}
-      {
+    {/*<nav class="footer-nav" aria-label="Legal links">
+      <!-- <a href="/legal-notice/">{SITE.ui.legalNoticeLabel}</a> -->
+      <!-- <a href="/privacy-policy/">{SITE.ui.privacyPolicyLabel}</a> -->
+      *
         SITE.business.socialProfiles.map((url) => (
           <a href={url} target="_blank" rel="noopener noreferrer">
             {socialLabel(url)}
           </a>
         ))
-      }
-    </nav>
+    </nav>*/}
   </div>
 
   <div class="container">
@@ -79,22 +78,6 @@ function socialLabel(url: string): string {
   .footer-text a {
     color: var(--color-dark-text-muted);
     font-size: var(--text-sm);
-  }
-
-  .footer-nav {
-    display: flex;
-    flex-direction: column;
-    gap: var(--space-1);
-  }
-
-  .footer-nav a {
-    color: var(--color-dark-text-muted);
-    font-size: var(--text-sm);
-  }
-
-  .footer-nav a:hover,
-  .footer-text a:hover {
-    color: var(--color-accent-bright);
   }
 
   .footer-copyright {
